@@ -1,4 +1,3 @@
-
   Coolstrap comes with some convenience helpers methods for header, footer, sections, list_view and more.
   see: lib/coolstrap-gen/templates/. to see more examples.
 
